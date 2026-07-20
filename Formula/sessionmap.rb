@@ -1,7 +1,6 @@
 class Sessionmap < Formula
   desc "Persistent thinking map for parallel AI coding agents"
   homepage "https://github.com/hao-cyber/session-map"
-  version "0.1.0-beta.2"
   license "MIT"
 
   depends_on macos: :ventura
