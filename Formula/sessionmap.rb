@@ -7,13 +7,13 @@ class Sessionmap < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/hao-cyber/session-map/releases/download/v0.1.0-beta.4/sessionmap-0.1.0-beta.4-darwin-arm64.tar.gz"
-      sha256 "8fb0d15baaa7896cef4d42b1eddf7a908056af7aea8c553cc1886ec6ee41791c"
+      url "https://github.com/hao-cyber/session-map/releases/download/v0.1.0-beta.5/sessionmap-0.1.0-beta.5-darwin-arm64.tar.gz"
+      sha256 "be47c12b391094d33164e80724847e0993c7918ea289e94f98aa18ae0297648e"
     end
 
     on_intel do
-      url "https://github.com/hao-cyber/session-map/releases/download/v0.1.0-beta.4/sessionmap-0.1.0-beta.4-darwin-x86_64.tar.gz"
-      sha256 "7d0af1913565eb11901eabb10da233c5bd51423a31e517cb807d6be12c71cd91"
+      url "https://github.com/hao-cyber/session-map/releases/download/v0.1.0-beta.5/sessionmap-0.1.0-beta.5-darwin-x86_64.tar.gz"
+      sha256 "1f9dc4517463aff1b065aa1a480ee3fa408060da13612300f345493ae98e7d56"
     end
   end
 
